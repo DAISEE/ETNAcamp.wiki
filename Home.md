@@ -11,7 +11,7 @@ Ce wiki (sous licence CC-BY-NC-SA 4.0) donne les instructions à suivre pour rep
 3. [Ethereum](https://github.com/DAISEE/UrbanEntrepreneurs/wiki/3.-Ethereum)
     * Installation  
     * Transactions  
-    * Smart-contracts  
+    * Smart Contracts  
     * Applications (DApps)  
 
 4. [Connexions](https://github.com/DAISEE/UrbanEntrepreneurs/wiki/4.-Connexion)
