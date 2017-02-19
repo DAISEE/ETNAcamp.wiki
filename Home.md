@@ -11,8 +11,8 @@ Ce wiki (sous licence CC-BY-NC-SA 4.0) donne les instructions à suivre pour rep
 # [2. Ethereum](https://github.com/DAISEE/ETNAcamp/wiki/2.-Ethereum)
 * Installation  
 * Transactions  
-* Smart Contracts  
-* Applications (DApps)  
+* Smart Contract  
+* Application (DApp)  
 
 # [3. Échanges](https://github.com/DAISEE/ETNAcamp/wiki/3.-Échanges)
 * Échanges d'énergie
